@@ -5909,10 +5909,10 @@
     "@wallet-standard/wallet" "^1.1.0"
     bs58 "^6.0.0"
 
-"@metamask/stake-sdk@^3.2.0", "@metamask/stake-sdk@^3.2.1":
-  version "3.3.0"
-  resolved "https://registry.npmjs.org/@metamask/stake-sdk/-/stake-sdk-3.3.0.tgz#4dbe867d1bc89d011c5b5243d4e16d96039bf49f"
-  integrity sha512-q1KvkajyPcc0KHjEHIDYEnAPckaKghN8SQzqYmlqmW93ziEeyRTivno7HLCptoeU4kqATQqB8HWYf4eeJ56LGg==
+"@metamask/stake-sdk@^3.2.1", "@metamask/stake-sdk@^3.4.0":
+  version "3.4.0"
+  resolved "https://registry.yarnpkg.com/@metamask/stake-sdk/-/stake-sdk-3.4.0.tgz#1635e1a81f1098de12a353925b389ea60b9a1f88"
+  integrity sha512-RwBXv3MVEeoCpD9OeEnfzfrg8ZB5FGiA+WCvVIj7ELaIoS6nTAKAqLGmTWnkSJIPURgYXrxV4Ye/KScr9Vbytg==
 
 "@metamask/superstruct@^3.0.0", "@metamask/superstruct@^3.1.0", "@metamask/superstruct@^3.2.1":
   version "3.2.1"
