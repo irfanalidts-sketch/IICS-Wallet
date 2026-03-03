@@ -4935,7 +4935,7 @@
     json-rpc-random-id "^1.0.1"
     pify "^5.0.0"
 
-"@metamask/eth-hd-keyring@^12.0.0", "@metamask/eth-hd-keyring@^12.1.0":
+"@metamask/eth-hd-keyring@^12.0.0":
   version "12.1.0"
   resolved "https://registry.yarnpkg.com/@metamask/eth-hd-keyring/-/eth-hd-keyring-12.1.0.tgz#f70e421cc7fbecc039b3f6347172444dadb10168"
   integrity sha512-jL7l1oPasTClknOuT0LleqyV9WbuXdM7fU5POramgjyh+sl++PyRh1W6cZzskNEXSpPH08pVy1Xh/LU7rNBPqQ==
@@ -4944,6 +4944,22 @@
     "@metamask/eth-sig-util" "^8.2.0"
     "@metamask/key-tree" "^10.0.2"
     "@metamask/scure-bip39" "^2.1.1"
+    "@metamask/utils" "^11.1.0"
+    ethereum-cryptography "^2.1.2"
+
+"@metamask/eth-hd-keyring@^13.1.0":
+  version "13.1.0"
+  resolved "https://registry.yarnpkg.com/@metamask/eth-hd-keyring/-/eth-hd-keyring-13.1.0.tgz#c527e2052a927c548c18fb610b633fa74ee3ca10"
+  integrity sha512-0n8J605KU69v0l4ph1HK0BO0SC0CKVepbAisANhHznB/iaidS4lmEu00dHIgQ2woTkRNIcFp8nGZAWNEfDcAuQ==
+  dependencies:
+    "@ethereumjs/tx" "^5.4.0"
+    "@ethereumjs/util" "^9.1.0"
+    "@metamask/eth-sig-util" "^8.2.0"
+    "@metamask/key-tree" "^10.0.2"
+    "@metamask/keyring-api" "^21.3.0"
+    "@metamask/keyring-utils" "^3.1.0"
+    "@metamask/scure-bip39" "^2.1.1"
+    "@metamask/superstruct" "^3.1.0"
     "@metamask/utils" "^11.1.0"
     ethereum-cryptography "^2.1.2"
 
@@ -5208,6 +5224,21 @@
     "@metamask/utils" "^11.1.0"
     bitcoin-address-validation "^2.2.3"
 
+"@metamask/keyring-api@^21.3.0":
+  version "21.5.0"
+  resolved "https://registry.yarnpkg.com/@metamask/keyring-api/-/keyring-api-21.5.0.tgz#2c5056bff71fb57968e786c85239d181d0823276"
+  integrity sha512-5LlFSgiZqx4MMQZ/OaiMHT2+XnYQFaJSof131C63oa+QcMBw5g+z3EeFsPBLcfKt6FKhun24/NQ5jZPvClu4WQ==
+  dependencies:
+    "@ethereumjs/tx" "^5.4.0"
+    "@metamask/eth-sig-util" "^8.2.0"
+    "@metamask/keyring-utils" "^3.2.0"
+    "@metamask/superstruct" "^3.1.0"
+    "@metamask/utils" "^11.1.0"
+    "@types/uuid" "^9.0.8"
+    async-mutex "^0.5.0"
+    bitcoin-address-validation "^2.2.3"
+    uuid "^9.0.1"
+
 "@metamask/keyring-controller@^22.0.1":
   version "22.0.1"
   resolved "https://registry.yarnpkg.com/@metamask/keyring-controller/-/keyring-controller-22.0.1.tgz#a672c97a8640bf3dc96ec316fa315cc9a50b2e7b"
@@ -5261,10 +5292,10 @@
     uuid "^9.0.1"
     webextension-polyfill "^0.12.0"
 
-"@metamask/keyring-utils@^3.0.0":
-  version "3.0.0"
-  resolved "https://registry.yarnpkg.com/@metamask/keyring-utils/-/keyring-utils-3.0.0.tgz#37ad4b948e7306ef7d157ed074377073526ea143"
-  integrity sha512-bo6Bgmz2uJ+DI5r9qyZjp435VCrc0A4nES/awTPnRWETqpbOBfMDVlLeQxQE88exCrE8efK2hTJ1by5fw8+N2g==
+"@metamask/keyring-utils@^3.0.0", "@metamask/keyring-utils@^3.1.0", "@metamask/keyring-utils@^3.2.0":
+  version "3.2.0"
+  resolved "https://registry.yarnpkg.com/@metamask/keyring-utils/-/keyring-utils-3.2.0.tgz#ff416136b784371032bc6949dc8b794b12634438"
+  integrity sha512-R+X/kYqd1r6kMHPAWpEc0LgVlgShci2iJAd8eNq+xpB/lB/H6w3KkEzBHXM5BsJWOTy27rAK71sbOZvue7Bgdg==
   dependencies:
     "@ethereumjs/tx" "^5.4.0"
     "@metamask/superstruct" "^3.1.0"
